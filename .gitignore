@@ -1,0 +1,37 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# PyCharm
+.idea/
+
+# Node.js
+node_modules/
+frontend/dist/
+
+# 업로드 영상 및 분석 데이터
+data/
+*.mp4
+*.pt
+*.pth
+*.npy
+*.npz
+*.db
+*.sqlite
+*.sqlite3
+
+# 모델 캐시
+.cache/
+models/
+checkpoints/
+
+# 임시 파일과 백업
+*.bak
+*.log
+*.zip

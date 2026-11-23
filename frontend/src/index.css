@@ -1,0 +1,4 @@
+/* Rewind AI V8 basic styles. Main dark theme lives in App.css. */
+:root { font-family: system-ui, "Malgun Gothic", "맑은 고딕", sans-serif; }
+body { margin: 0; }
+#root { min-height: 100vh; }
