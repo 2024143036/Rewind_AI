@@ -607,3 +607,8 @@ def delete_uploaded_video(video_id: str):
 
     delete_video_record(video_id)
     return {'deleted': True, 'video_id': video_id}
+
+
+# REWIND_SCENE_DETECTION_WEB_ADDON
+from backend.scene_detection_router import router as scene_detection_router
+app.include_router(scene_detection_router)

@@ -1,3 +1,4 @@
+import SceneDetectionPanel from "./SceneDetectionPanel";
 
 import React, { useState, useEffect, useRef } from "react";
 import "./App.css";
@@ -477,6 +478,9 @@ export default function App() {
             </div>
           )}
         </section>
+
+        {/* REWIND_SCENE_DETECTION_WEB_ADDON */}
+        <SceneDetectionPanel selectedVideo={selectedVideo} videoRef={videoRef} />
 
         {/* AI 검색 */}
         <section className="panel">
